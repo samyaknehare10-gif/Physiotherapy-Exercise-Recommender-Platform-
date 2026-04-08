@@ -1,1 +1,2 @@
 # Physiotherapy-Exercise-Recommender-Platform-
+The Physiotherapy Exercise Recommender Platform is a digital health solution designed to assist both physiotherapists and patients. It automates the creation of rehabilitation programs by analyzing a patient's specific injury, mobility levels, and recovery progress. By leveraging machine learning, the platform ensures that home exercise programs (HEPs) are not just generic templates, but dynamic routines that evolve as the patient heals.
